@@ -30,7 +30,7 @@ pub struct ServerProfile {
 pub const ANDROID: ServerProfile = ServerProfile {
     id: "android",
     name: "Android",
-    id_server: "1.67324877.cn:25556",
+    id_server: "114.67.207.69:25556",
     relay_server: "1.67324877.cn:25557",
     api_server: "http://1.67324877.cn:25554",
     voice_token_url: "http://1.67324877.cn:25553",
