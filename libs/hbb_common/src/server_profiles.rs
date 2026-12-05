@@ -40,20 +40,20 @@ pub const ANDROID: ServerProfile = ServerProfile {
 pub const PC_1: ServerProfile = ServerProfile {
     id: "pc_1",
     name: "服务器 1",
-    id_server: "dtg.67324877.cn:25556",
-    relay_server: "dtg.67324877.cn:25557",
-    api_server: "http://dtg.67324877.cn:25554",
-    voice_token_url: "http://dtg.67324877.cn:25553",
+    id_server: "114.67.207.69:25556",
+    relay_server: "114.67.207.69:25557",
+    api_server: "http://114.67.207.69:25554",
+    voice_token_url: "http://114.67.207.69:25553",
 };
 
 // PC配置2
 pub const PC_2: ServerProfile = ServerProfile {
     id: "pc_2",
     name: "服务器 2",
-    id_server: "das.67324877.cn:25556",
-    relay_server: "das.67324877.cn:25557",
-    api_server: "http://das.67324877.cn:25554",
-    voice_token_url: "http://das.67324877.cn:25553",
+    id_server: "114.67.207.69:25556",
+    relay_server: "114.67.207.69:25557",
+    api_server: "http://114.67.207.69:25554",
+    voice_token_url: "http://114.67.207.69:25553",
 };
 
 pub const PC_PROFILES: &[ServerProfile] = &[PC_1, PC_2];
