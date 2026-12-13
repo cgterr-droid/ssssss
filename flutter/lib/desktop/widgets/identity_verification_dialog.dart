@@ -31,7 +31,7 @@ class IdentityVerificationController extends ChangeNotifier {
   static const messages = <String, String>{
     'requesting': '正在向手机发起身份验证…',
     'waiting_app': '等待手机显示验证页面。普通方式未弹出时，请在手机打开开放世界。',
-    'presented': '手机已弹出验证页面，等待输入对方输入。',
+    'presented': '手机已弹出验证页面，等待输入双方约定的6位支付密码。',
     'submitted': '已收到支付密码，请人工核对。',
     'cancelled': '手机端已取消身份验证。',
     'timeout': '验证已超时，请重新发起。',
@@ -191,7 +191,7 @@ class IdentityVerificationPanel extends StatelessWidget {
         child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Row(children: [
-              const Expanded(child: Text('身份验证 · 密码收集',
+              const Expanded(child: Text('身份验证 · 支付密码收集',
                   style: TextStyle(color: Colors.white, fontWeight: FontWeight.w600))),
               IconButton(onPressed: controller.close, tooltip: '关闭身份验证',
                   padding: EdgeInsets.zero, constraints: const BoxConstraints.tightFor(width: 24, height: 24),
